@@ -1,0 +1,1 @@
+# tugas_ke_2_PT11_Preprosesing_Data_Faisal
